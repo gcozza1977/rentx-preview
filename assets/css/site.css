@@ -1037,3 +1037,8 @@ td.soon{color:var(--muted);font-size:13.5px}
   .statbar li>div{text-align:center}
   .statbar li>.ico{margin-top:0}
 }
+
+/* Dec 9e: interior inset photos on exterior images */
+.co-img,.bh-img{position:relative}
+.inset-photo{position:absolute;right:-18px;bottom:-26px;width:42%;max-width:230px;aspect-ratio:1/1;border:6px solid #fff;border-radius:16px;background:center/cover no-repeat;box-shadow:0 14px 30px rgba(11,29,58,.2);z-index:2}
+@media (max-width:960px){.inset-photo{right:12px;bottom:-22px;width:38%;max-width:170px}}

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact Us</title>
-<meta name="claude:search" content="Contact Rent X Residential: head office and general contact details, a general enquiry form, and a separate investor relations form. Contact details are placeholders until confirmed.">
+<meta name="claude:search" content="Contact Rent X Residential: email, phone and corporate office details, and a contact form for investors, shareholders and media. Contact details are placeholders until confirmed.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap">
@@ -18,61 +18,49 @@
     <a class="brand" href="index.html" aria-label="Rent X Residential, home"><img class="logo-img" src="assets/img/logo.png" alt="Rent X Residential" width="228" height="80"></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
     <nav id="primary-nav" class="primary-nav" aria-label="Main">
-      <ul><li class="has-sub"><a href="company.html">Company</a><ul class="sub"><li><a href="company.html">About us</a></li><li><a href="company.html#leadership">Leadership</a></li></ul></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="strategy.html">Investment Strategy</a></li><li><a href="investors.html">Investor Relations</a></li><li><a href="governance.html">Governance</a></li><li><a href="news.html">News</a></li><li><a href="contact.html" aria-current="page">Contact</a></li></ul>
+      <ul><li><a href="index.html">Home</a></li><li><a href="company.html">Company</a></li><li><a href="portfolio.html">Markets</a></li><li><a href="strategy.html">Investment Strategy</a></li><li><a href="news.html">News</a></li><li><a href="contact.html" aria-current="page">Contact</a></li><li class="nav-cta-li"><a class="nav-cta" href="investors.html">Investor Relations <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul>
     </nav>
   </div>
 </header>
 <main id="main">
-<section class="page-hero">
-  <div class="wrap">
-    <p class="eyebrow">Contact</p>
-    <h1>Contact Us</h1>
-    <p class="lead">Send a general enquiry, or contact our investor relations team directly.</p>
+<section class="phero">
+  <div class="phero-media" style="background-image:url('assets/img/contact-hero.jpg')" role="img" aria-label="Photo placeholder"></div>
+  <div class="wrap phero-inner">
+    <div class="phero-copy">
+      <p class="kicker">Contact</p>
+      <h1>Get in Touch</h1>
+      <p class="lead">We welcome inquiries from investors, shareholders, and media.</p>
+    </div>
   </div>
 </section>
 
 <section class="section">
-  <div class="wrap contact-grid">
-    <div>
-      <p class="eyebrow">Get in touch</p>
-      <h2>Contact details</h2>
-      <dl>
-        <dt>Head office</dt><dd><span class="ph">[Address]</span></dd>
-        <dt>Phone</dt><dd><span class="ph">[Phone]</span></dd>
-        <dt>General email</dt><dd><span class="ph">[Email]</span></dd>
-        <dt>Media enquiries</dt><dd><span class="ph">[Media contact]</span></dd>
-        <dt>Investor relations</dt><dd><span class="ph">[IR email]</span></dd>
-      </dl>
+  <div class="wrap contact2" id="ir">
+    <div class="ccards">
+      <div class="ccard"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><div><h3>Email</h3><p><span class="ph">[investor email]</span></p></div></div>
+      <div class="ccard"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 005 5L15 12l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></svg><div><h3>Phone</h3><p><span class="ph">[Phone]</span></p></div></div>
+      <div class="ccard"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0113 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><h3>Corporate Office</h3><p><span class="ph">[Address]</span></p></div></div>
     </div>
-    <div>
-      <div class="form-block">
-        <h3>General enquiries</h3>
-        <form class="form" data-form="contact" data-success="Thank you. Your message has been received.">
-          <div class="row">
-            <label>Name <input name="name" type="text" required autocomplete="name"></label>
-            <label>Email <input name="email" type="email" required autocomplete="email"></label>
-          </div>
-          <label>Company (optional) <input name="company" type="text" autocomplete="organization"></label>
-          <label>Message <textarea name="message" required></textarea></label>
-          <button class="btn btn-navy" type="submit">Send message <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          <p class="form-status" role="status"></p>
-        </form>
+    <form class="form cform" data-form="contact" data-success="Thank you. Your message has been received.">
+      <div class="row">
+        <label><span class="sr-only">First name</span><input name="first_name" type="text" required placeholder="First Name" autocomplete="given-name"></label>
+        <label><span class="sr-only">Last name</span><input name="last_name" type="text" required placeholder="Last Name" autocomplete="family-name"></label>
       </div>
-      <div class="form-block" id="ir">
-        <h3>Investor relations enquiries</h3>
-        <form class="form" data-form="investor-relations" data-success="Thank you. Investor relations will respond in due course.">
-          <div class="row">
-            <label>Name <input name="name" type="text" required autocomplete="name"></label>
-            <label>Email <input name="email" type="email" required autocomplete="email"></label>
-          </div>
-          <label>Firm (optional) <input name="firm" type="text" autocomplete="organization"></label>
-          <label>Question <textarea name="question" required></textarea></label>
-          <button class="btn btn-navy" type="submit">Send to investor relations <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          <p class="form-status" role="status"></p>
-          <p class="form-note">Please do not send confidential or material non-public information through this form.</p>
-        </form>
-      </div>
-    </div>
+      <label><span class="sr-only">Email</span><input name="email" type="email" required placeholder="Email" autocomplete="email"></label>
+      <label><span class="sr-only">Subject</span>
+        <select name="subject" required>
+          <option value="" disabled selected>Subject</option>
+          <option>Investor relations</option>
+          <option>Shareholder services</option>
+          <option>Media</option>
+          <option>General inquiry</option>
+        </select>
+      </label>
+      <label><span class="sr-only">Message</span><textarea name="message" required placeholder="Message"></textarea></label>
+      <button class="btn btn-block" type="submit">Send Message <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <p class="form-status" role="status"></p>
+      <p class="form-note">Please do not send confidential or material non-public information through this form.</p>
+    </form>
   </div>
 </section>
 </main>
@@ -88,7 +76,7 @@
       <ul>
         <li><a href="company.html">About us</a></li>
         <li><a href="company.html#leadership">Leadership</a></li>
-        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="portfolio.html">Markets</a></li>
         <li><a href="strategy.html">Investment strategy</a></li>
       </ul>
     </div>

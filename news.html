@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>News and Events</title>
-<meta name="claude:search" content="News and events for Rent X Residential Inc.: press releases, investor events such as the annual meeting and results calls, and investor presentations. Entries are sample layouts until real items are released.">
+<meta name="claude:search" content="News and events for Rent X Residential: press releases, company updates and market insights with filters, an events calendar and an email sign-up for investor updates. Entries are sample layouts until real items are released.">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap">
@@ -18,37 +18,41 @@
     <a class="brand" href="index.html" aria-label="Rent X Residential, home"><img class="logo-img" src="assets/img/logo.png" alt="Rent X Residential" width="228" height="80"></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
     <nav id="primary-nav" class="primary-nav" aria-label="Main">
-      <ul><li class="has-sub"><a href="company.html">Company</a><ul class="sub"><li><a href="company.html">About us</a></li><li><a href="company.html#leadership">Leadership</a></li></ul></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="strategy.html">Investment Strategy</a></li><li><a href="investors.html">Investor Relations</a></li><li><a href="governance.html">Governance</a></li><li><a href="news.html" aria-current="page">News</a></li><li><a href="contact.html">Contact</a></li></ul>
+      <ul><li><a href="index.html">Home</a></li><li><a href="company.html">Company</a></li><li><a href="portfolio.html">Markets</a></li><li><a href="strategy.html">Investment Strategy</a></li><li><a href="news.html" aria-current="page">News</a></li><li><a href="contact.html">Contact</a></li><li class="nav-cta-li"><a class="nav-cta" href="investors.html">Investor Relations <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a></li></ul>
     </nav>
   </div>
 </header>
 <main id="main">
-<section class="page-hero">
-  <div class="wrap">
-    <p class="eyebrow">News and events</p>
-    <h1>News and Events</h1>
-    <p class="lead">Press releases, investor events and presentations from Rent X Residential Inc.</p>
+<section class="phero">
+  <div class="phero-media" style="background-image:url('assets/img/news-hero.jpg')" role="img" aria-label="Photo placeholder"></div>
+  <div class="wrap phero-inner">
+    <div class="phero-copy">
+      <p class="kicker">News</p>
+      <h1>Company Updates &amp; Market Insights</h1>
+      <p class="lead">Announcements, portfolio milestones, and perspectives on the single-family rental market.</p>
+    </div>
   </div>
 </section>
-<nav class="subnav" aria-label="Investor relations sections"><div class="wrap subnav-inner"><a href="investors.html">Overview</a><a href="investors-stock.html">Stock information</a><a href="investors-financials.html">Financial reports</a><a href="news.html" aria-current="page">News and events</a><a href="governance.html">Governance</a><a href="contact.html#ir">Contact IR</a></div></nav>
+
 <section class="section">
   <div class="wrap">
-    <p class="eyebrow">Press releases</p>
-    <h2>News releases</h2>
+    <div class="filters" role="group" aria-label="Filter news">
+      <button type="button" class="pill on" data-filter="all">All</button>
+      <button type="button" class="pill" data-filter="press">Press Releases</button>
+      <button type="button" class="pill" data-filter="company">Company Updates</button>
+      <button type="button" class="pill" data-filter="market">Market Insights</button>
+    </div>
     <span class="sample">Sample entries for layout. Replace with released items.</span>
-    <div class="mt-sm">
-      <article class="news-item"><p class="news-date"><span class="ph">[Date]</span></p><div><h3><span class="ph">[Press release title]</span></h3><p><span class="ph">[One-sentence summary]</span></p></div></article>
-
-      <article class="news-item"><p class="news-date"><span class="ph">[Date]</span></p><div><h3><span class="ph">[Press release title]</span></h3><p><span class="ph">[One-sentence summary]</span></p></div></article>
-
-      <article class="news-item"><p class="news-date"><span class="ph">[Date]</span></p><div><h3><span class="ph">[Press release title]</span></h3><p><span class="ph">[One-sentence summary]</span></p></div></article>
-
+    <div class="nlist">
+      <article class="nitem" data-cat="press"><div class="nthumb" style="background-image:url('assets/img/news-1.jpg')" role="img" aria-label="Photo placeholder"></div><div><p class="nmeta"><span class="ph">[Date]</span> <span>&middot;</span> Press Release</p><h3>Rent X Residential Announces TSXV Listing</h3><p>Rent X Residential to commence trading on the TSX Venture Exchange under the symbol RNTX.</p></div><span class="narrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></article>
+      <article class="nitem" data-cat="company"><div class="nthumb" style="background-image:url('assets/img/news-2.jpg')" role="img" aria-label="Photo placeholder"></div><div><p class="nmeta"><span class="ph">[Date]</span> <span>&middot;</span> Company Update</p><h3><span class="ph">[Portfolio update title]</span></h3><p><span class="ph">[One-sentence summary]</span></p></div><span class="narrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></article>
+      <article class="nitem" data-cat="market"><div class="nthumb" style="background-image:url('assets/img/news-3.jpg')" role="img" aria-label="Photo placeholder"></div><div><p class="nmeta"><span class="ph">[Date]</span> <span>&middot;</span> Market Insight</p><h3>The Enduring Demand for Single-Family Rentals</h3><p>Why single-family rental housing continues to be a compelling long-term investment.</p></div><span class="narrow"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></article>
     </div>
   </div>
 </section>
 <section class="section alt">
   <div class="wrap">
-    <p class="eyebrow">Events</p>
+    <p class="kicker dark">Events</p>
     <h2>Events calendar</h2>
     <span class="sample">Sample entries for layout.</span>
     <div class="mt-sm">
@@ -61,14 +65,19 @@
     </div>
   </div>
 </section>
-<section class="section">
-  <div class="wrap split">
+<section class="subscribe" id="subscribe">
+  <div class="wrap subscribe-grid">
     <div>
-      <p class="eyebrow">Presentations</p>
-      <h2>Investor materials</h2>
-      <p class="lead">Get updates by email. <a href="index.html#subscribe">Subscribe for investor updates</a>.</p>
+      <h2>Stay informed</h2>
+      <p>Get the latest news, results and investor updates from Rent X Residential.</p>
     </div>
-    <ul class="doc-list"><li><div><strong><span class="ph">[Corporate presentation]</span></strong></div><span><span class="ph">[Date, PDF]</span></span></li><li><div><strong><span class="ph">[Fact sheet]</span></strong></div><span><span class="ph">[Date, PDF]</span></span></li></ul>
+    <form class="sub-form" data-form="subscribe" data-success="Thank you. You are subscribed to investor updates.">
+      <label class="sr-only" for="sub-email">Email address</label>
+      <input id="sub-email" name="email" type="email" required placeholder="Email address" autocomplete="email">
+      <button class="btn btn-navy" type="submit">Subscribe for updates <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <label class="consent"><input name="consent" type="checkbox" required> I agree to receive investor updates from Rent X Residential by email. I can unsubscribe at any time.</label>
+      <p class="form-status" role="status"></p>
+    </form>
   </div>
 </section>
 <section class="section alt">
@@ -112,7 +121,7 @@
       <ul>
         <li><a href="company.html">About us</a></li>
         <li><a href="company.html#leadership">Leadership</a></li>
-        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="portfolio.html">Markets</a></li>
         <li><a href="strategy.html">Investment strategy</a></li>
       </ul>
     </div>

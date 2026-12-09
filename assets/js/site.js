@@ -60,3 +60,17 @@
     });
   });
 })();
+
+// News filters
+(function () {
+  var pills = document.querySelectorAll("[data-filter]");
+  pills.forEach(function (p) {
+    p.addEventListener("click", function () {
+      var f = p.getAttribute("data-filter");
+      pills.forEach(function (q) { q.classList.toggle("on", q === p); });
+      document.querySelectorAll(".nitem[data-cat]").forEach(function (it) {
+        it.hidden = !(f === "all" || it.getAttribute("data-cat") === f);
+      });
+    });
+  });
+})();

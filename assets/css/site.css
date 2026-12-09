@@ -1078,3 +1078,25 @@ td.soon{color:var(--muted);font-size:13.5px}
 .band::before{background:linear-gradient(90deg,rgba(11,29,58,.9) 0%,rgba(11,29,58,.62) 32%,rgba(11,29,58,.1) 64%,rgba(11,29,58,0) 100%)}
 .g8 img,.g10 img{object-position:50% 58%}
 .g7 img{object-position:50% 50%}
+
+/* Dec 9h: icard picture shows the whole house; band is a strip of homes; layered corner shape */
+.icard{grid-template-columns:36% 1fr}
+.icard-img{background-position:50% 0;clip-path:polygon(0 0,100% 0,92% 100%,0 100%)}
+.band{background:linear-gradient(118deg,#0A1A36 0%,#13305C 55%,#0D2348 100%)}
+.band::before{background:linear-gradient(90deg,rgba(10,26,54,1) 0%,rgba(10,26,54,.96) 30%,rgba(10,26,54,.35) 44%,rgba(10,26,54,0) 56%)}
+.band-photos{position:absolute;top:0;bottom:0;right:0;width:66%;display:flex;z-index:-2}
+.band-photos span{flex:1;margin-left:-26px;clip-path:polygon(40px 0,100% 0,calc(100% - 40px) 100%,0 100%);background:center/cover no-repeat}
+.band-photos span:first-child{margin-left:0}
+.band-inner{align-items:center}
+.band-inner>div{max-width:520px}
+.band p{margin-bottom:22px}
+.phero::after{width:150px;height:115px;clip-path:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 230'%3E%3Cpolygon points='300,0 300,230 0,230' fill='%230B1F3F'/%3E%3Cpolygon points='300,38 300,230 62,230' fill='%23fff'/%3E%3Cpolygon points='300,46 300,230 76,230' fill='%23C8102E'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+.band::after{width:130px;height:100px;clip-path:none;transform:rotate(180deg);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 230'%3E%3Cpolygon points='300,0 300,230 0,230' fill='%230B1F3F'/%3E%3Cpolygon points='300,38 300,230 62,230' fill='%23fff'/%3E%3Cpolygon points='300,46 300,230 76,230' fill='%23C8102E'/%3E%3C/svg%3E") center/100% 100% no-repeat}
+@media (max-width:760px){
+  .icard{grid-template-columns:1fr}
+  .icard-img{height:230px;clip-path:polygon(0 0,100% 0,100% 90%,0 100%)}
+  .band-photos{width:100%;opacity:.5}
+  .band::before{background:linear-gradient(90deg,rgba(10,26,54,.9),rgba(10,26,54,.7))}
+  .phero::after{width:96px;height:74px}
+  .band::after{width:90px;height:69px}
+}

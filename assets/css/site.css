@@ -1124,3 +1124,6 @@ td.soon{color:var(--muted);font-size:13.5px}
 @media (max-width:760px){.band-inner{padding-top:104px;padding-bottom:44px}}
 /* Dec 9m: value card photo fills its column at mid widths */
 @media (min-width:761px){.icard-img{height:auto}}
+/* Dec 9n: no navy fade over the first house; photos run off the right edge (no navy wedge after the last house) */
+.band::before{background:linear-gradient(90deg,rgba(10,26,54,1) 0%,rgba(10,26,54,1) calc(var(--L) + 440px),rgba(10,26,54,0) calc(var(--L) + 440px))}
+@media(min-width:761px){.band-photos{right:-44px}}

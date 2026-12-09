@@ -1143,3 +1143,18 @@ td.soon{color:var(--muted);font-size:13.5px}
 .tm-full .tm-body{display:flex;align-items:center;padding:30px 36px}
 .tm-full .tm-bio{font-size:16px;line-height:1.7}
 @media (max-width:900px){.tm-full{grid-template-columns:1fr}.tm-full .tm-top{flex-direction:row;align-items:center;padding:24px}.tm-full .tm-body{padding:22px 24px 26px}}
+/* Dec 9q: phone menu: left-aligned rows, Investors collapses until tapped */
+@media (max-width:1040px){
+  .primary-nav{padding:4px 24px 18px}
+  .primary-nav ul{flex-direction:column;align-items:stretch;gap:0;text-align:left}
+  .primary-nav li{width:100%}
+  .primary-nav>ul>li>a{display:flex;align-items:center;justify-content:space-between;width:100%;padding:17px 0;border-bottom:1px solid var(--line);font:600 17px/1.2 var(--body);color:var(--ink)}
+  .primary-nav>ul>li>a[aria-current="page"]{color:var(--red)}
+  .primary-nav .has-sub>a .ico-chev{display:block;width:18px;height:18px;transition:transform .2s}
+  .primary-nav .has-sub.sub-open>a .ico-chev{transform:rotate(180deg)}
+  .primary-nav .has-sub .sub{display:none;padding:2px 0 8px 14px}
+  .primary-nav .has-sub.sub-open .sub{display:flex}
+  .primary-nav .has-sub:hover .ico-chev{transform:none}
+  .primary-nav .has-sub.sub-open:hover .ico-chev{transform:rotate(180deg)}
+  .primary-nav .sub a{padding:12px 0;font:500 16px/1.2 var(--body);color:var(--muted);border:0;border-radius:0;background:none}
+}

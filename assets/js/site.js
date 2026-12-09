@@ -10,6 +10,15 @@
       var open = nav.classList.toggle("open");
       toggle.setAttribute("aria-expanded", String(open));
     });
+    // Phone: tap a section with a submenu to open or close it
+    nav.querySelectorAll(".has-sub > a").forEach(function (a) {
+      a.addEventListener("click", function (e) {
+        if (!window.matchMedia("(max-width:1040px)").matches) return;
+        e.preventDefault();
+        var li = a.parentNode, o = li.classList.toggle("sub-open");
+        a.setAttribute("aria-expanded", String(o));
+      });
+    });
   }
 
   // Stock quote blocks: fill from config once a symbol and live feed are connected.

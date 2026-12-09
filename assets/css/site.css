@@ -1127,3 +1127,19 @@ td.soon{color:var(--muted);font-size:13.5px}
 /* Dec 9n: no navy fade over the first house; photos run off the right edge (no navy wedge after the last house) */
 .band::before{background:linear-gradient(90deg,rgba(10,26,54,1) 0%,rgba(10,26,54,1) calc(var(--L) + 440px),rgba(10,26,54,0) calc(var(--L) + 440px))}
 @media(min-width:761px){.band-photos{right:-44px}}
+/* Dec 9o: Company/News/Contact: sub-page hero uses the home split; full bios on Company */
+.ns-sub .ns-inner{min-height:clamp(600px,74vh,720px);padding-top:40px;padding-bottom:56px}
+.ns-sub h1{font-size:52px;max-width:none}
+.ns-sub .ns-copy{max-width:480px}
+@media (max-width:1100px){.ns-sub h1{font-size:44px}}
+@media (max-width:760px){.ns-sub .ns-inner{padding-top:30px;padding-bottom:40px;min-height:0}.ns-sub h1{font-size:36px}}
+.tm-full .tm-bio{display:block;-webkit-line-clamp:unset;overflow:visible}
+.tm-full .tm-body{padding-bottom:30px}
+/* Dec 9p: Company bios as full-width rows */
+.tm-grid:has(.tm-full){grid-template-columns:minmax(0,1fr);max-width:none;gap:20px}
+.tm-full{display:grid;grid-template-columns:340px minmax(0,1fr)}
+.tm-full .tm-top{min-height:0;align-items:flex-start;flex-direction:column;justify-content:center;gap:16px;padding:32px}
+.tm-full .tm-top::after{left:32px}
+.tm-full .tm-body{display:flex;align-items:center;padding:30px 36px}
+.tm-full .tm-bio{font-size:16px;line-height:1.7}
+@media (max-width:900px){.tm-full{grid-template-columns:1fr}.tm-full .tm-top{flex-direction:row;align-items:center;padding:24px}.tm-full .tm-body{padding:22px 24px 26px}}

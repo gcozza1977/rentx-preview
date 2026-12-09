@@ -795,3 +795,26 @@ td.soon{color:var(--muted);font-size:13.5px}
 .ir-profile .kicker-red{margin:0 0 10px;font-size:12px}
 .ir-ticker b{font-weight:700}
 .ir-profile .kicker-red{color:var(--red)}
+
+/* ---- Dec 9: finalizing placeholders + management team */
+.tbd{display:inline-block;color:var(--muted);font-weight:700;letter-spacing:.1em}
+.tm-lead{font-size:17px;line-height:1.55;color:var(--muted);max-width:720px;margin:-2px 0 28px}
+.tm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start}
+.tm-card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 1px 2px rgba(11,31,63,.04),0 10px 28px rgba(11,31,63,.06)}
+.tm-top{position:relative;display:flex;align-items:center;gap:18px;min-height:128px;padding:26px 28px;background:linear-gradient(135deg,var(--navy) 0%,var(--navy-2) 100%);color:#fff}
+.tm-top::after{content:"";position:absolute;left:28px;bottom:0;width:44px;height:4px;background:var(--red);border-radius:2px 2px 0 0}
+.tm-face{flex:0 0 72px;width:72px;height:72px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.35);overflow:hidden}
+.tm-face span{font:600 24px/1 var(--display);letter-spacing:.02em;color:#fff}
+.tm-face img{width:100%;height:100%;object-fit:cover}
+.tm-top h3{font:600 21px/1.2 var(--display);letter-spacing:-.01em;margin:0 0 6px;color:#fff}
+.tm-title{margin:0;font-size:14px;line-height:1.4;color:#C9D6EA}
+.tm-body{padding:24px 28px 26px}
+.tm-bio{margin:0;font-size:15px;line-height:1.65;color:var(--muted);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:6;overflow:hidden}
+.tm-card.open .tm-bio{display:block;-webkit-line-clamp:unset;overflow:visible}
+.tm-more{display:inline-flex;align-items:center;gap:6px;margin-top:16px;padding:0;border:0;background:none;font:600 14px/1 var(--body);color:var(--navy);cursor:pointer}
+.tm-more:hover{color:var(--red)}
+.tm-more .ico-sm{transition:transform .2s}
+.tm-card.open .tm-more .ico-sm{transform:rotate(180deg)}
+@media (max-width:1020px){.tm-grid{grid-template-columns:minmax(0,1fr);max-width:640px}}
+@media (max-width:560px){.tm-top{padding:22px;gap:14px;min-height:0}.tm-top::after{left:22px}.tm-face{flex-basis:60px;width:60px;height:60px}.tm-face span{font-size:20px}.tm-body{padding:20px 22px 22px}}
+.ir-top-start{align-items:start}

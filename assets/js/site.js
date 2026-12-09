@@ -74,3 +74,17 @@
     });
   });
 })();
+
+// Management bios: expand / collapse
+window.addEventListener("load", function () {
+  document.querySelectorAll(".tm-card").forEach(function (c) {
+    var b = c.querySelector(".tm-more"), p = c.querySelector(".tm-bio");
+    if (!b || !p) return;
+    if (p.scrollHeight <= p.clientHeight + 2) { b.hidden = true; return; }
+    b.addEventListener("click", function () {
+      var o = c.classList.toggle("open");
+      b.setAttribute("aria-expanded", o ? "true" : "false");
+      b.querySelector("span").textContent = o ? "Show less" : "Read full bio";
+    });
+  });
+});

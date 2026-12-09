@@ -528,3 +528,102 @@ h1,h2,h3,h4{font-family:var(--display);color:var(--ink);letter-spacing:-.02em}
 .fcard p{font-size:15.5px}
 .phero-media{background-position:center 55%}
 @media (max-width:760px){.phero h1{font-size:34px}.phero-inner{min-height:0}}
+
+/* ================= Homepage additions (Dec 9 2026 mock) ================= */
+.stat-note{margin:14px 0 0;text-align:center;font-size:12.5px;font-style:italic;color:var(--muted)}
+.hsec{padding:30px 0 0}
+.hsec-last{padding-bottom:56px}
+.kicker-red{font:700 13px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 18px}
+.barh{position:relative;padding-left:22px;font:700 34px/1.12 var(--display);letter-spacing:-.025em;margin:0 0 16px}
+.barh::before{content:"";position:absolute;left:0;top:5px;bottom:5px;width:5px;border-radius:2px;background:var(--red)}
+
+/* portfolio map card */
+.pcard{display:grid;grid-template-columns:36% 1fr;gap:20px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh);padding:30px 26px 26px 40px}
+.pcard-copy p:last-child{font-size:17px;line-height:1.5;color:var(--ink);max-width:380px;margin:0}
+.pmap{display:block;width:100%;height:auto}
+.pmap-land path{fill:#D6DFEB;stroke:#fff;stroke-width:1.2;stroke-linejoin:round}
+.pmap-line{stroke:#0F2549;stroke-width:1.8}
+.pmap-dot{fill:var(--red);stroke:#fff;stroke-width:3.5}
+.pmap-tag{fill:#0F2549}
+.pmap-text{fill:#fff;font:700 20px var(--body);letter-spacing:.04em}
+
+/* investment approach card */
+.icard{display:grid;grid-template-columns:31% 1fr;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh);overflow:hidden;min-height:250px}
+.icard-img{background:center/cover no-repeat;clip-path:polygon(0 0,100% 0,80% 100%,0 100%)}
+.icard-body{padding:26px 28px 30px 8px}
+.kicker.center{justify-content:center}
+.kicker.long::before,.kicker.long::after{width:104px}
+.icard h2{text-align:center;font:700 36px/1.1 var(--display);letter-spacing:-.025em;margin:0 0 22px}
+.pillars{display:grid;grid-template-columns:repeat(4,1fr)}
+.pillars>div{text-align:center;padding:2px 16px;border-left:1px solid #D9E0EA}
+.pillars>div:first-child{border-left:0}
+.pillars .ico{display:block;width:42px;height:42px;margin:0 auto 10px;color:var(--red);stroke-width:1.6}
+.pillars h3{font:700 17.5px/1.2 var(--body);letter-spacing:-.01em;margin:0 0 6px}
+.pillars p{margin:0;font-size:14px;line-height:1.4;color:var(--muted)}
+
+/* listing band */
+.xband{position:relative;overflow:hidden;display:flex;align-items:center;gap:30px;height:104px;padding-right:34px;background:linear-gradient(90deg,#0F2549 0%,#13305C 50%,#0B1D3A 100%);border-radius:16px;border-bottom:7px solid var(--red);box-shadow:var(--sh)}
+.xband-img{flex:none;align-self:stretch;width:210px;background:center/cover no-repeat;clip-path:polygon(0 0,100% 0,64% 100%,0 100%)}
+.xband-mark{display:flex;align-items:center;gap:10px;font:800 60px/1 var(--display);font-variation-settings:"ital" 10;letter-spacing:-.03em;color:#fff}
+.xslash{display:inline-block;width:13px;height:44px;background:var(--red);transform:skewX(-22deg)}
+.xband-text{margin:0;padding-left:34px;border-left:2px solid rgba(255,255,255,.55);font:500 19px/1.35 var(--body);letter-spacing:.13em;text-transform:uppercase;color:#fff}
+.xband-badge{margin-left:auto;flex:none;padding:14px 38px;border-radius:10px;background:var(--red);color:#fff;font:700 28px/1 var(--body);letter-spacing:.01em;white-space:nowrap}
+
+/* stay informed */
+.sbar{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:30px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--sh);padding:22px 30px 22px 42px}
+.sbar-title{display:flex;align-items:center;gap:22px;padding-right:30px;border-right:2px solid #D9E0EA}
+.sbar-title .ico{width:40px;height:40px;color:var(--red);stroke-width:1.8}
+.sbar-title h2{margin:0;font:700 28px/1 var(--display);letter-spacing:-.02em;white-space:nowrap}
+.sbar-text{margin:0;max-width:250px;font-size:15px;line-height:1.4;color:var(--ink)}
+.sbar-field{display:flex;justify-self:end;width:100%;max-width:460px}
+.sbar-field input{flex:1;min-width:0;height:46px;padding:0 16px;border:1px solid #C9D1DC;border-right:0;border-radius:8px 0 0 8px;font:400 15.5px var(--body);color:var(--ink);background:#fff}
+.sbar-field .btn{height:46px;border-radius:0 8px 8px 0;padding:0 24px;background:var(--red);border-color:var(--red);color:#fff}
+.sbar-field .btn:hover{background:var(--red-2);border-color:var(--red-2)}
+.sbar .form-status{grid-column:1/-1;margin:0}
+.sbar .form-status:empty{display:none}
+
+/* footer */
+.site-footer.f2{background:#0B1D3A;color:#fff;padding:30px 0 22px;margin:0}
+.f2-top{display:flex;align-items:center;gap:34px;padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.35)}
+.f2-top .brand-icon{width:62px}
+.f2-top .brand-word{color:#fff;font-size:19px}
+.f2-div{flex:none;width:1.5px;height:46px;background:rgba(255,255,255,.55)}
+.f2-nav{flex:1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 28px}
+.f2-nav a{color:#fff;font:500 15px/1.2 var(--body);text-decoration:none}
+.f2-nav a:hover{color:#FF8A9A}
+.f2-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 20px;padding-top:18px;font-size:14px;color:#E2E8F2}
+.f2-bottom p{margin:0}
+.f2-bottom b{color:#fff;font-weight:700}
+.f2-sep{margin:0 14px;opacity:.6}
+
+@media (max-width:1100px){
+  .pcard{grid-template-columns:1fr;padding:28px}
+  .icard{grid-template-columns:1fr}
+  .icard-img{height:200px;clip-path:polygon(0 0,100% 0,100% 82%,0 100%)}
+  .icard-body{padding:26px}
+  .xband-mark{font-size:46px}
+  .xband-text{font-size:15px}
+  .xband-badge{font-size:22px;padding:12px 24px}
+  .sbar{grid-template-columns:1fr;gap:16px;padding:24px}
+  .sbar-title{border-right:0;padding-right:0}
+  .sbar-text{max-width:none}
+  .sbar-field{justify-self:stretch;max-width:none}
+  .f2-top{flex-wrap:wrap}
+  .f2-div{display:none}
+  .f2-nav{flex-basis:100%;justify-content:flex-start}
+}
+@media (max-width:760px){
+  .barh{font-size:27px}
+  .pillars{grid-template-columns:1fr 1fr;row-gap:22px}
+  .pillars>div:nth-child(3){border-left:0}
+  .icard h2{font-size:28px}
+  .kicker.long::before,.kicker.long::after{width:36px}
+  .xband{flex-wrap:wrap;height:auto;gap:14px;padding:22px 22px 24px}
+  .xband-img{display:none}
+  .xband-text{border-left:0;padding-left:0}
+  .xband-badge{margin-left:0}
+  .sbar-title h2{font-size:24px}
+  .f2-bottom{flex-direction:column}
+}
+.sbar>*{min-width:0}
+@media (max-width:760px){.sbar-field .btn{padding:0 16px}.sbar{padding:22px 18px}}

@@ -88,3 +88,55 @@ window.addEventListener("load", function () {
     });
   });
 });
+
+// News: category + year filters together
+(function () {
+  var list = document.querySelector(".nlist");
+  if (!list) return;
+  var yearSel = document.querySelector("[data-year-filter]");
+  var empty = document.querySelector(".nw-empty");
+  function apply() {
+    var on = document.querySelector("[data-filter].on");
+    var cat = on ? on.getAttribute("data-filter") : "all";
+    var yr = yearSel ? yearSel.value : null;
+    var shown = 0;
+    list.querySelectorAll(".nitem").forEach(function (it) {
+      var ok = (cat === "all" || it.getAttribute("data-cat") === cat) && (!yr || it.getAttribute("data-year") === yr);
+      it.hidden = !ok; if (ok) shown++;
+    });
+    if (empty) empty.hidden = shown > 0;
+  }
+  document.querySelectorAll("[data-filter]").forEach(function (p) { p.addEventListener("click", function () { setTimeout(apply, 0); }); });
+  if (yearSel) yearSel.addEventListener("change", apply);
+})();
+
+// Portfolio gallery lightbox
+(function () {
+  var box = document.querySelector(".lightbox");
+  if (!box || typeof box.showModal !== "function") return;
+  var img = box.querySelector("img");
+  document.querySelectorAll(".g-item").forEach(function (b) {
+    b.addEventListener("click", function () {
+      img.src = b.getAttribute("data-full");
+      img.alt = b.querySelector("img").alt;
+      box.showModal();
+    });
+  });
+  box.querySelector(".lb-close").addEventListener("click", function () { box.close(); });
+  box.addEventListener("click", function (e) { if (e.target === box) box.close(); });
+})();
+
+// Contact: route cards and ?topic= pick the form topic
+(function () {
+  var form = document.querySelector(".ct-form");
+  if (!form) return;
+  function pick(key) {
+    var r = form.querySelector('input[data-topic="' + key + '"]');
+    if (r) r.checked = true;
+  }
+  var t = new URLSearchParams(location.search).get("topic");
+  if (t) pick(t);
+  document.querySelectorAll(".route-go[data-topic]").forEach(function (a) {
+    a.addEventListener("click", function () { pick(a.getAttribute("data-topic")); });
+  });
+})();

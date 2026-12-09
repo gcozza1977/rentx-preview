@@ -1043,27 +1043,31 @@ td.soon{color:var(--muted);font-size:13.5px}
 .inset-photo{position:absolute;right:-18px;bottom:-26px;width:42%;max-width:230px;aspect-ratio:1/1;border:6px solid #fff;border-radius:16px;background:center/cover no-repeat;box-shadow:0 14px 30px rgba(11,29,58,.2);z-index:2}
 @media (max-width:960px){.inset-photo{right:12px;bottom:-22px;width:38%;max-width:170px}}
 
-/* Dec 9f: homepage hero, a framed card aligned to the page grid */
-.hcard-sec{padding:26px 0 0}
-.hcard{position:relative;overflow:hidden;isolation:isolate;display:flex;align-items:center;min-height:540px;background:#fff;border-radius:22px;box-shadow:var(--sh)}
-.hcard-media,.hcard-edge{position:absolute;top:0;bottom:0;right:0;clip-path:polygon(130px 0,100% 0,100% 100%,0 100%)}
-.hcard-media{width:60%;z-index:0;background:center/cover no-repeat}
-.hcard-edge{width:calc(60% + 16px);background:var(--red);z-index:-1}
-.hcard-copy{position:relative;z-index:1;padding:56px 0 56px 60px;max-width:600px}
-.hcard h1{font:650 56px/1.04 var(--display);letter-spacing:-.03em;color:var(--navy);margin:0 0 20px;max-width:11ch}
-.hcard .lead{font-size:18px;line-height:1.5;color:var(--muted);max-width:390px;margin:0}
-.hcard .kicker{color:var(--red)}
-.hcard-sec+.statbar-wrap{margin-top:24px}
-@media (max-width:1100px){.hcard h1{font-size:46px}.hcard-media{width:56%}.hcard-edge{width:calc(56% + 16px)}.hcard-copy{padding-left:40px}}
+/* Dec 9f: homepage hero, full-width navy / photo split */
+.ns{--L:max(20px,calc((100vw - 1200px)/2));position:relative;isolation:isolate;overflow:hidden;color:#fff;background:linear-gradient(118deg,#0A1A36 0%,#13305C 40%,#0D2348 64%,#0A1A36 100%)}
+.ns-media,.ns-edge{position:absolute;top:0;bottom:0;right:0;clip-path:polygon(140px 0,100% 0,100% 100%,0 100%)}
+.ns-media{left:calc(var(--L) + 480px);z-index:-1;background:center 60%/cover no-repeat}
+.ns-edge{left:calc(var(--L) + 462px);z-index:-2;background:var(--red)}
+.ns-inner{min-height:clamp(620px,74vh,720px);display:flex;align-items:center;padding-top:50px;padding-bottom:118px}
+.ns-copy{max-width:470px}
+.ns h1{font:650 58px/1.04 var(--display);letter-spacing:-.03em;color:#fff;margin:0 0 20px;max-width:11ch}
+.ns .lead{font-size:18px;line-height:1.5;color:#E4EAF4;max-width:420px;margin:0}
+.ns .kicker{color:#fff}
+@media (max-width:1100px){.ns h1{font-size:50px}.ns-media{left:calc(var(--L) + 440px)}.ns-edge{left:calc(var(--L) + 422px)}.ns-copy{max-width:430px}}
 @media (max-width:760px){
-  .hcard-sec{padding-top:14px}
-  .hcard-sec .wrap{padding:0 14px}
-  .hcard{display:block;min-height:0;border-radius:18px}
-  .hcard-media{position:relative;width:auto;height:230px;clip-path:none;order:-1}
-  .hcard-edge{display:none}
-  .hcard-copy{padding:28px 22px 30px;border-top:5px solid var(--red)}
-  .hcard h1{font-size:36px;max-width:none}.hcard .lead{font-size:16.5px}
-  .hcard-sec+.statbar-wrap{margin-top:16px}
+  .ns{display:flex;flex-direction:column}
+  .ns-edge{display:none}
+  .ns-media{position:relative;left:auto;clip-path:none;height:250px;order:-1;z-index:0;background-position:50% 40%}
+  .ns-inner{min-height:0;display:block;padding-top:30px;padding-bottom:110px;border-top:5px solid var(--red)}
+  .ns h1{font-size:38px;max-width:none}.ns .lead{font-size:16.5px}
 }
-.hcard-sec .wrap{padding:0 20px}
-@media (max-width:760px){.hcard-sec .wrap{padding:0 14px}}
+/* preview only: full-width photo hero (mock-hero-full.html) */
+.fh{position:relative;isolation:isolate;overflow:hidden;color:#fff;background:#1d2a3a}
+.fh-media{position:absolute;inset:0;z-index:-3;background:50% 58%/cover no-repeat}
+.fh::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(7,12,22,.78) 0%,rgba(7,12,22,.6) 28%,rgba(7,12,22,.18) 52%,rgba(7,12,22,0) 68%),linear-gradient(0deg,rgba(7,12,22,.28) 0%,rgba(7,12,22,0) 30%)}
+.fh-inner{min-height:clamp(600px,76vh,760px);display:flex;align-items:center;padding-top:50px;padding-bottom:120px}
+.fh-copy{max-width:560px}
+.fh h1{font:650 58px/1.04 var(--display);letter-spacing:-.03em;color:#fff;margin:0 0 20px;max-width:11ch;text-shadow:0 2px 22px rgba(0,0,0,.35)}
+.fh .lead{font-size:18px;line-height:1.5;color:#fff;max-width:440px;margin:0;text-shadow:0 1px 14px rgba(0,0,0,.4)}
+.fh .kicker{color:#fff}
+.fh-shape{position:absolute;right:0;bottom:0;width:clamp(110px,14vw,250px);height:auto;display:block;z-index:1}

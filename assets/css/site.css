@@ -627,3 +627,6 @@ h1,h2,h3,h4{font-family:var(--display);color:var(--ink);letter-spacing:-.02em}
 }
 .sbar>*{min-width:0}
 @media (max-width:760px){.sbar-field .btn{padding:0 16px}.sbar{padding:22px 18px}}
+.f2-right{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}
+.f2-right a{color:#fff;text-decoration:none}
+.f2-right a:hover{color:#FF8A9A;text-decoration:underline}

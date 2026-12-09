@@ -629,3 +629,4 @@ h1,h2,h3{font-family:var(--display);color:var(--ink);letter-spacing:-.02em}
 .contact2>*,.cform .row>*{min-width:0}
 @media (max-width:760px){.phero h1{font-size:38px}.cform .row{grid-template-columns:1fr}}
 @media (max-width:1040px){.contact2{grid-template-columns:minmax(0,1fr)}.ccard p{overflow-wrap:anywhere}}
+.ph{white-space:normal}

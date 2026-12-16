@@ -1159,3 +1159,9 @@ td.soon{color:var(--muted);font-size:13.5px}
   .primary-nav .has-sub.sub-open:hover .ico-chev{transform:rotate(180deg)}
   .primary-nav .sub a{padding:12px 0;font:500 16px/1.2 var(--body);color:var(--muted);border:0;border-radius:0;background:none}
 }
+
+/* Email alerts not live yet (Dec 16, 2026): the newswire sign-up page replaces this line when it is ready */
+.alerts-soon{display:inline-flex;align-items:center;margin:0;padding:12px 18px;border-radius:8px;background:#EEF2F7;color:var(--muted);font:600 14.5px/1.2 var(--body)}
+.sbar .alerts-soon{justify-self:end}
+.nw-box-dark .alerts-soon{background:rgba(255,255,255,.12);color:#fff}
+@media (max-width:1100px){.sbar .alerts-soon{justify-self:start}}

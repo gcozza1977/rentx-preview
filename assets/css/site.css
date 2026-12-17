@@ -1178,3 +1178,7 @@ td.soon{color:var(--muted);font-size:13.5px}
 #leadership .sec-head,#board .sec-head,#leadership .sec-sub,#board .sec-sub{max-width:none}
 
 .f2-solo{padding-top:0;align-items:center}
+
+/* larger stat icons */
+.statbar .ico{width:48px;height:48px}
+@media (max-width:760px){.statbar .ico{width:38px;height:38px}}

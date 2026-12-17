@@ -1216,3 +1216,8 @@ td.soon{color:var(--muted);font-size:13.5px}
 @media (max-width:1100px){.ct-grid.ct-left{grid-template-columns:minmax(0,1fr)}}
 
 .co-collage{align-self:center}
+
+/* strategy steps: no boxes, just the red accents */
+.steps,.steps li,.steps li+li{border:0;border-radius:0;background:none}
+.steps li+li::before{left:28px}
+.bh-collage{align-self:center}

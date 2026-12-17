@@ -1173,3 +1173,5 @@ td.soon{color:var(--muted);font-size:13.5px}
 /* Investor Relations hero: show the whole house photo */
 .phero-media.ir-house{background-size:contain;background-position:right center;background-repeat:no-repeat}
 @media (max-width:760px){.phero-media.ir-house{background-size:cover;background-position:center}}
+.ns-media.ir-stock{background-size:auto 114%;background-position:12% 0}
+@media (max-width:760px){.ns-media.ir-stock{background-size:cover;background-position:50% 30%}}

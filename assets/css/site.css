@@ -1167,8 +1167,8 @@ td.soon{color:var(--muted);font-size:13.5px}
 @media (max-width:1100px){.sbar .alerts-soon{justify-self:start}}
 
 /* 7 IR tiles: last one fills the row */
-.ir-tiles>.ir-tile:last-child:nth-child(4n+3){grid-column:span 2}
-@media (max-width:760px){.ir-tiles>.ir-tile:last-child:nth-child(4n+3){grid-column:auto}.ir-tiles>.ir-tile:last-child:nth-child(odd){grid-column:span 2}}
+.ir-tiles:has(>.ir-tile:nth-child(5):last-child){grid-template-columns:repeat(5,1fr)}
+@media (max-width:760px){.ir-tiles:has(>.ir-tile:nth-child(5):last-child){grid-template-columns:1fr 1fr}.ir-tiles>.ir-tile:last-child:nth-child(odd){grid-column:span 2}}
 
 /* Investor Relations hero: show the whole house photo */
 .phero-media.ir-house{background-size:contain;background-position:right center;background-repeat:no-repeat}

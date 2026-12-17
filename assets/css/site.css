@@ -1195,3 +1195,9 @@ td.soon{color:var(--muted);font-size:13.5px}
 .route dd{font-size:14px}
 .route dd a{white-space:nowrap}
 @media (max-width:1320px){.route dd a{white-space:normal;overflow-wrap:anywhere}}
+
+/* company hero: same split hero as contact, room for the stats bar */
+.ns-co .ns-inner{padding-bottom:120px}
+.ns-co h1{max-width:12ch}
+.ns+.statbar-wrap{margin-top:-58px}
+@media (max-width:760px){.ns-co .ns-inner{padding-bottom:80px}}

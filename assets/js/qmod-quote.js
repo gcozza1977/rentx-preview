@@ -31,7 +31,9 @@
     box.parentNode.insertBefore(note, box.nextSibling);
     var n = 0;
     var timer = setInterval(function () {
-      var bad = /invalid symbol/i.test(box.textContent || "");
+      var txt = (box.textContent || "").trim();
+      var bad = /invalid symbol/i.test(txt) ||
+        (n > 16 && !box.querySelector(".highcharts-container, table, .qmod-newsitem") && txt.length < 40);
       box.hidden = bad; note.hidden = !bad;
       if (++n > 120) clearInterval(timer);
     }, 500);

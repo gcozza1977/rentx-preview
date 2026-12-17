@@ -21,15 +21,19 @@
    message in place of that error; the module takes over by itself once data exists. */
 (function () {
   document.querySelectorAll(".qtool[data-rx-fallback]").forEach(function (tool) {
+    var box = document.createElement("div");
+    tool.parentNode.insertBefore(box, tool);
+    box.appendChild(tool);
     var note = document.createElement("p");
     note.className = tool.getAttribute("data-rx-fallback-class") || "ir-empty";
     note.innerHTML = tool.getAttribute("data-rx-fallback");
     note.hidden = true;
-    tool.parentNode.insertBefore(note, tool.nextSibling);
-    function check() {
-      var bad = /invalid symbol|no data|not available/i.test(tool.textContent || "");
-      tool.hidden = bad; note.hidden = !bad;
-    }
-    new MutationObserver(check).observe(tool, { childList: true, subtree: true, characterData: true });
+    box.parentNode.insertBefore(note, box.nextSibling);
+    var n = 0;
+    var timer = setInterval(function () {
+      var bad = /invalid symbol/i.test(box.textContent || "");
+      box.hidden = bad; note.hidden = !bad;
+      if (++n > 120) clearInterval(timer);
+    }, 500);
   });
 })();

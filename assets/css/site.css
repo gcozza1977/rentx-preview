@@ -1175,3 +1175,4 @@ td.soon{color:var(--muted);font-size:13.5px}
 @media (max-width:760px){.phero-media.ir-house{background-size:cover;background-position:center}}
 .ns-media.ir-stock{background-size:auto 114%;background-position:12% 0}
 @media (max-width:760px){.ns-media.ir-stock{background-size:cover;background-position:50% 30%}}
+#leadership .sec-head,#board .sec-head,#leadership .sec-sub,#board .sec-sub{max-width:none}

@@ -8,6 +8,7 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="preload" href="assets/fonts/SaansVF-trial.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css?v=bd20261217">
+<link rel="stylesheet" href="assets/css/qmod.css?v=1">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -27,19 +28,9 @@
 
 <section class="ir-sec">
   <div class="wrap ir-top">
-    <div class="ir-quote" data-quote aria-live="polite">
-  <div class="ir-quote-top">
-    <span class="ir-ticker">TSXV: <b data-f="symbol">RNTX</b></span>
-    <span class="ir-quote-name">Rent X Residential Inc.</span>
-  </div>
-  <div class="ir-quote-now"><span class="ir-price" data-f="price">&mdash;</span><span class="ir-change" data-f="change">&mdash;</span></div>
-  <dl class="ir-quote-grid">
-    <div><dt>Day high</dt><dd data-f="high">&mdash;</dd></div>
-    <div><dt>Day low</dt><dd data-f="low">&mdash;</dd></div>
-    <div><dt>Volume</dt><dd data-f="volume">&mdash;</dd></div>
-    <div><dt>Market cap</dt><dd data-f="cap">&mdash;</dd></div>
-  </dl>
-  <p class="ir-quote-note" data-f="asOf">Quotes appear here once RNTX begins trading on the TSX Venture Exchange.</p>
+    <div class="ir-quote">
+  <div class="rx-quote-top" id="rxQuoteTop1" hidden><span class="rx-quote-ticker"><span class="rx-quote-exchange"></span><b class="rx-quote-symbol"></b></span><span class="rx-quote-name"></span></div>
+  <div data-rx-dq="rxQuoteTop1" data-qmod-tool="detailedquotetab" data-qmod-params='{"lang":"en","symbol":"RNTX:CA"}' class="qtool"></div>
   <a class="ir-more light" href="investors-stock.html">Stock information <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 </div>
     <div class="ir-card ir-results">
@@ -73,6 +64,7 @@
 </section>
 <section class="ir-fine">
   <div class="wrap">
+    <p class="qm-attrib"><a href="https://www.quotemedia.com/data-coverage" target="_blank" rel="noopener">Market Data</a> powered by <a href="https://www.quotemedia.com" target="_blank" rel="noopener">QuoteMedia</a>. Copyright &copy; 2026. Data delayed 15 minutes unless otherwise indicated (view <a href="https://www.quotemedia.com/legal/tos/#times" target="_blank" rel="noopener">delay times</a> for all exchanges). RT=Real-Time, EOD=End of Day, PD=Previous Day. <a href="https://www.quotemedia.com/legal/tos/" target="_blank" rel="noopener">Terms of Use</a>.</p>
     <p><strong>Forward-looking information.</strong> This website contains forward-looking information within the meaning of applicable Canadian securities legislation. Such information is subject to risks and uncertainties, and actual results may differ materially. See <a href="terms.html#fli">Terms and Conditions</a> for more detail. Certain measures referred to on this website are non-IFRS measures; see <a href="terms.html#nonifrs">non-IFRS measures</a>.</p>
     <p>Neither TSX Venture Exchange nor its Regulation Services Provider (as that term is defined in the policies of the TSX Venture Exchange) accepts responsibility for the adequacy or accuracy of this content.</p>
   </div>
@@ -86,5 +78,7 @@
 </footer>
 <script src="assets/js/config.js?v=b8d7017b9b"></script>
 <script src="assets/js/site.js?v=b8d7017b9b"></script>
+<script src="assets/js/qmod-quote.js"></script>
+<script id="qmod" type="application/javascript" src="https://qmod.quotemedia.com/js/qmodLoader.js" data-qmod-wmid="134399" data-qmod-env="app"></script>
 </body>
 </html>

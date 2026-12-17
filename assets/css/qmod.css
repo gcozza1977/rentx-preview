@@ -1,0 +1,156 @@
+/* QuoteMedia QMod styles for Rent X Residential (WMID 134399, IMP-3574).
+   Supplied by QuoteMedia; site-specific overrides at the end. */
+
+:root {
+  --rx-navy: #0B1D3A; --rx-navy-2: #15335F; --rx-ink: #0F1A2E; --rx-muted: #5A6478;
+  --rx-red: #E0102F; --rx-red-2: #C40D28; --rx-line: #E3E8F0; --rx-mist: #F6F8FB;
+  --rx-up: #12805C; --rx-down: #E0102F;
+  --QMOD-font-family: "Saans", system-ui, Arial, sans-serif;
+  --QMOD-default-font-size: 15px;
+  --QMOD-primary-text: var(--rx-ink); --QMOD-secondary-text: var(--rx-muted);
+  --QMOD-ticker-red: var(--rx-down); --QMOD-ticker-green: var(--rx-up);
+  --QMOD-primary-border: 1px solid var(--rx-line); --QMOD-primary-color: var(--qmods-link-color);
+  --qmods-primary: var(--rx-red); --qmods-primary-hover: var(--rx-red-2); --qmods-link-color: var(--rx-ink);
+  --qmods-headline-font-family: "Saans", system-ui, Arial, sans-serif;
+  --qmods-headline-color: var(--rx-ink);
+  --qmods-headline-h1-font-size: 26px; --qmods-headline-h2-font-size: 26px; --qmods-headline-h3-font-size: 13px;
+  --qmods-headline-font-weight: 700; --qmods-headline-background: none; --qmods-headline-h3-background: none;
+  --qmods-headline-letter-spacing: -0.02em;
+  --qmods-headline-h2-border: none; --qmods-headline-h2-border-width: none;
+  --qmods-headline-h3-border: none; --qmods-headline-h3-border-width: none;
+  --qmods-btn-font-family: "Saans", system-ui, Arial, sans-serif;
+  --qmods-btn-border-radius: 999px; --qmods-btn-padding: 9px 16px; --qmods-btn-font-color: #FFFFFF;
+  --qmods-btn-letter-spacing: normal; --qmods-btn-font-weight: 600; --qmods-btn-text-transform: none;
+  --qmods-btn-hover-font-color: #FFFFFF; --qmods-btn-hover-background: var(--rx-red-2);
+  --qmods-paginate-btn-border-radius: 999px; --qmods-paginate-btn-color: var(--rx-ink);
+  --qmods-paginate-btn-background: #FFFFFF; --qmods-paginate-btn-active-background: var(--rx-red);
+}
+.qmod-ui-tool { font-family: var(--QMOD-font-family); color: var(--QMOD-primary-text); }
+
+/* ---------- Detailed Quote ---------- */
+.rx-quote-top { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; font-family: var(--QMOD-font-family); }
+.rx-quote-top[hidden] { display: none; }
+.rx-quote-ticker { background: var(--rx-red); border-radius: 8px; padding: 8px 12px; font-size: 15px; font-weight: 700; line-height: 1; letter-spacing: .02em; color: #FFFFFF; }
+.rx-quote-ticker b { font-weight: 700; }
+.rx-quote-name { font-size: 14.5px; color: #C9D4E6; }
+.qmod-detailedquote.qmod-ui-tool { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 14px; margin: 26px 0 0; padding: 0; background: none; font-family: var(--QMOD-font-family); color: #FFFFFF; }
+.qmod-detailedquote .qmod-quotehead, .qmod-detailedquote .qmod-quotehead .qmod-block-wrapper, .qmod-detailedquote .qmod-quotehead .pure-g, .qmod-detailedquote .qmod-quotehead .pure-u-1, .qmod-detailedquote .qmod-head-left, .qmod-detailedquote .qmod-mkt-hours, .qmod-detailedquote .qmod-mkt-top, .qmod-detailedquote .qmod-mkt-btm, .qmod-detailedquote .qmod-entline { display: contents; }
+.qmod-detailedquote .qmod-quotehead .qmod-block-wrapper > div:first-child, .qmod-detailedquote .qmod-change-icon, .qmod-detailedquote .qmod-mkt-mid, .qmod-detailedquote .qmod-after-hours, .qmod-detailedquote .qmod-premarket-hours, .qmod-detailedquote .qmod-reghalt, .qmod-detailedquote .qmod-mkt-btm .qmod-volume, .qmod-detailedquote .qmod-ent-item:has([rv-html="data.key.exLgName"]), .qmod-detailedquote .qmod-block-wrapper > .qmod-heading, .qmod-detailedquote .qmod-quote-element { display: none; }
+.qmod-detailedquote .qmod-quotehead .qmod-mkt-hours .qmod-mkt-top .qmod-last { order: 1; font-size: 48px; font-weight: 700; line-height: 1; letter-spacing: -.02em; color: #FFFFFF; }
+.qmod-detailedquote .qmod-entline .qmod-ent-item:has([rv-html="data.key.currency"]) { order: 2; margin: 0 0 0 -8px; padding: 0; font-size: 14px; font-weight: 600; letter-spacing: .04em; color: #9FB0CC; }
+.qmod-detailedquote .qmod-quotehead .qmod-mkt-hours .qmod-mkt-top .qmod-change { order: 3; margin-top: 10px; font-size: 16px; font-weight: 600; line-height: 1; color: #9FB0CC; }
+.qmod-detailedquote .qmod-quotehead .qmod-mkt-hours .qmod-mkt-top .qmod-change.qmod-ch-up { color: #6EE7A8; }
+.qmod-detailedquote .qmod-quotehead .qmod-mkt-hours .qmod-mkt-top .qmod-change.qmod-ch-down { color: #FF8A9A; }
+.qmod-detailedquote .qmod-mkt-top .qmod-change .qmod-pct { margin-left: 4px; }
+.qmod-detailedquote.qmod-ui-tool > .qmod-block-wrapper { order: 4; flex: 0 0 100%; margin: 22px 0 0; padding: 18px 0 0; border-top: 1px solid rgba(255, 255, 255, .18); background: none; }
+.qmod-detailedquote .qmod-quotegrid { margin: 0; }
+.qmod-detailedquote .qmod-quotegrid-table { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 20px; margin: 0; }
+.qmod-detailedquote .qmod-quotegrid-table > div, .qmod-detailedquote .qmod-quotegrid-table .qmod-box-wrap { display: contents; }
+.qmod-detailedquote .qmod-quote-element-high { order: 1; }
+.qmod-detailedquote .qmod-quote-element-low { order: 2; }
+.qmod-detailedquote .qmod-quote-element-sharevolume { order: 3; }
+.qmod-detailedquote .qmod-quote-element-marketcap { order: 4; }
+.qmod-detailedquote .qmod-quotegrid .qmod-quote-element-high.qmod-line-sep, .qmod-detailedquote .qmod-quotegrid .qmod-quote-element-low.qmod-line-sep, .qmod-detailedquote .qmod-quotegrid .qmod-quote-element-sharevolume.qmod-line-sep, .qmod-detailedquote .qmod-quotegrid .qmod-quote-element-marketcap.qmod-line-sep { display: block; margin: 0; padding: 0; border: 0; background: none; }
+.qmod-detailedquote .qmod-quote-element > div { display: block; width: auto; }
+.qmod-detailedquote .qmod-quote-element .qmod-label { margin: 0; padding: 0; font-size: 12.5px; font-weight: 400; line-height: 1.3; letter-spacing: .06em; text-transform: uppercase; text-align: left; color: #9FB0CC; }
+.qmod-detailedquote .qmod-quote-element .qmod-data-point { margin: 4px 0 0; padding: 0; font-size: 18px; font-weight: 600; line-height: 1.1; text-align: left; color: #FFFFFF; }
+.qmod-detailedquote .qmod-mkt-btm .qmod-datetime, .qmod-detailedquote .qmod-entline .qmod-ent-item { margin: 18px 0 0; padding: 0; font-size: 12.5px; font-weight: 400; line-height: 1.5; letter-spacing: 0; text-transform: none; color: #9FB0CC; }
+.qmod-detailedquote .qmod-mkt-btm .qmod-datetime { order: 5; }
+.qmod-detailedquote .qmod-entline .qmod-ent-item:has([rv-html^="data.entitlement"]) { order: 6; }
+.qmod-detailedquote .qmod-entline .qmod-ent-item:has([rv-html^="tplLang.marketclosed"]) { order: 7; }
+.qmod-detailedquote .qmod-mkt-btm .qmod-datetimezone { margin-left: 4px; }
+.qmod-detailedquote .qmod-entline .qmod-ent-item:has([rv-html^="data.entitlement"])::before, .qmod-detailedquote .qmod-entline .qmod-ent-item:has([rv-html^="tplLang.marketclosed"])::before { content: "\00B7"; margin-right: 6px; padding: 0; color: inherit; }
+.qmod-detailedquote .qmod-entline .qmod-ent-item:has([rv-html^="data.entitlement"]), .qmod-detailedquote .qmod-entline .qmod-ent-item:has([rv-html^="tplLang.marketclosed"]) { margin-left: -8px; }
+@media (max-width: 760px) { .qmod-detailedquote .qmod-quotehead .qmod-mkt-hours .qmod-mkt-top .qmod-last { font-size: 40px; } }
+
+/* ---------- Interactive Chart ---------- */
+.qmod-simplechart.qmod-ui-tool h2.qmod-heading { display: flex; justify-content: flex-end; min-height: 0; margin: 0 0 4px; padding: 0; background: none; font-size: 0; }
+.qmod-simplechart .qmod-fullscreen-btn { font-family: var(--QMOD-font-family); font-size: 13.5px; color: var(--rx-muted); }
+.qmod-simplechart .qmod-fullscreen-btn:hover, .qmod-simplechart .qmod-fullscreen-btn:focus { color: var(--rx-red); }
+.qmod-simplechart .qmod-block-wrapper { margin-bottom: 0; background: transparent; }
+.qmod-simplechart.qmod-ui-tool .qmod-block-wrapper .qmod-chart-js { margin: 0; }
+.qmod-simplechart .qmod-chips .qmod-chip-list-item { border-color: var(--rx-line); border-radius: 999px; }
+.qmod-simplechart.qmod-ui-tool .qmod-group-btn-ul { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; border: 0; border-radius: 0; background: transparent; }
+.qmod-simplechart.qmod-ui-tool .qmod-group-btn-ul .qmod-group-btn { height: 34px; margin: 0; padding: 0 16px; border: 1px solid var(--rx-line); border-radius: var(--qmods-btn-border-radius); background: #FFFFFF; color: var(--rx-ink); font-family: var(--qmods-btn-font-family); font-size: 13.5px; font-weight: var(--qmods-btn-font-weight); }
+.qmod-simplechart.qmod-ui-tool .qmod-group-btn-ul .qmod-group-btn:hover, .qmod-simplechart.qmod-ui-tool .qmod-group-btn-ul .qmod-group-btn:focus { border-color: var(--rx-red); background: #FFFFFF; color: var(--rx-red); }
+.qmod-simplechart.qmod-ui-tool .qmod-group-btn-ul .qmod-group-btn.qmod-active, .qmod-simplechart.qmod-ui-tool .qmod-group-btn-ul .qmod-group-btn.qmod-active:hover { border-color: var(--qmods-primary); background: var(--qmods-primary); color: var(--qmods-btn-font-color); }
+.qmod-simplechart.qmod-ui-tool .qmod-group-btn-ul .qmod-group-btn .qmod-btn-text { color: inherit; }
+.qmod-simplechart .qmod-a11y-dropdown2-combobox { border-color: #C9D1DC; border-radius: 8px; color: var(--rx-ink); }
+.qmod-simplechart .qmod-a11y-dropdown2-listbox { border-color: var(--rx-line); border-radius: 10px; box-shadow: 0 14px 32px rgba(11, 29, 58, .14); }
+.qmod-simplechart .qmod-a11y-dropdown2-listbox-item.qmod-option-current, .qmod-simplechart .qmod-a11y-dropdown2-listbox-item:hover { background: var(--rx-mist); color: var(--rx-red); }
+.qmod-simplechart .qmod-main-chart { border: 1px solid var(--rx-line); border-radius: 12px; background: #FBFCFE; overflow: hidden; }
+.qmod-simplechart .highcharts-container text { font-family: var(--QMOD-font-family) !important; }
+
+/* ---------- Filings (SEDAR+) ---------- */
+.qmod-sec-filings .qmod-quotehead { display: none; }
+.qmod-sec-filings .qmod-block-wrapper { background: transparent; }
+.qmod-sec-filings.qmod-ui-tool h2.qmod-heading { margin: 0 0 18px; padding: 0; background: none; font-family: var(--qmods-headline-font-family); font-size: var(--qmods-headline-h2-font-size); font-weight: var(--qmods-headline-font-weight); line-height: 1.15; letter-spacing: var(--qmods-headline-letter-spacing); color: var(--qmods-headline-color); }
+.qmod-sec-filings .qmod-modifiers { margin: 0 0 18px; padding: 0; }
+.qmod-sec-filings .qmod-dropdown-label { font-size: 13.5px; color: var(--rx-muted); }
+.qmod-sec-filings .qmod-a11y-dropdown2 { border-color: #C9D1DC; border-radius: 8px; }
+.qmod-sec-filings .qmod-a11y-dropdown2-combobox { padding: 9px 30px 9px 14px; color: var(--rx-ink); }
+.qmod-sec-filings .qmod-a11y-dropdown2-listbox { border-color: var(--rx-line); border-radius: 10px; box-shadow: 0 14px 32px rgba(11, 29, 58, .14); }
+.qmod-sec-filings .qmod-a11y-dropdown2-listbox-item.qmod-option-current, .qmod-sec-filings .qmod-a11y-dropdown2-listbox-item:hover { background: var(--rx-mist); color: var(--rx-red); }
+.qmod-sec-filings .dataTables_wrapper { margin: 0; }
+.qmod-sec-filings table.qmod-table { border: 1px solid var(--rx-line); border-radius: 4px; border-collapse: separate; border-spacing: 0; overflow: hidden; }
+.qmod-sec-filings table.qmod-table thead th { padding: 14px 18px; border: 0; background: var(--rx-navy); color: #FFFFFF; font-size: 13px; font-weight: 700; line-height: 1.3; letter-spacing: .08em; text-transform: uppercase; }
+.qmod-sec-filings table.qmod-table tbody tr, .qmod-sec-filings table.qmod-table tbody tr.odd, .qmod-sec-filings table.qmod-table tbody tr.even { background: #FFFFFF; }
+.qmod-sec-filings table.qmod-table tbody td { padding: 14px 18px; border-top: 1px solid var(--rx-line); font-size: 15px; color: var(--rx-ink); vertical-align: middle; }
+.qmod-sec-filings table.qmod-table tbody td.qmod-filing-datefiled { white-space: nowrap; }
+.qmod-sec-filings table.qmod-table tbody td a { color: var(--rx-ink); font-weight: 500; text-decoration: none; }
+.qmod-sec-filings table.qmod-table tbody td a:hover { color: var(--rx-red); text-decoration: underline; }
+.qmod-sec-filings .qmod-filings-icons i, .qmod-sec-filings .qmod-filings-icons i.filings-html { color: var(--rx-navy); }
+.qmod-sec-filings table.qmod-table.dataTable.dtr-column > tbody > tr > td.control.qmod-control::before { color: var(--rx-navy); }
+.qmod-sec-filings .qmod-filings-icons i.filings-pdf { color: var(--rx-red); }
+.qmod-sec-filings .qmod-pager-cont .qmod-pager-item, .qmod-sec-filings .qmod-pager-cont .qmod-pager-item.qmod-pager-prev, .qmod-sec-filings .qmod-pager-cont .qmod-pager-item.qmod-pager-next { min-width: 34px; height: 34px; padding: 0 14px; border: 1px solid var(--rx-line); border-radius: 999px; background: #FFFFFF; color: var(--rx-ink); font-family: var(--qmods-btn-font-family); font-size: 13.5px; font-weight: 600; line-height: 32px; transition: background .15s, border-color .15s, color .15s; }
+.qmod-sec-filings .qmod-pager-cont .qmod-pager-item:hover, .qmod-sec-filings .qmod-pager-cont .qmod-pager-item:focus, .qmod-sec-filings .qmod-pager-cont .qmod-pager-item.qmod-pager-prev:hover, .qmod-sec-filings .qmod-pager-cont .qmod-pager-item.qmod-pager-next:hover { border-color: var(--rx-red); background: #FFFFFF; color: var(--rx-red); }
+.qmod-sec-filings .qmod-pager-cont .qmod-pager-item.qmod-pager-dots { border-color: transparent; background: transparent; }
+.qmod-sec-filings .qmod-pager-cont .qmod-pager-item.qmod-pager-active, .qmod-sec-filings .qmod-pager-cont .qmod-pager-item.qmod-pager-active:hover { border-color: var(--rx-red); background: var(--rx-red); color: #FFFFFF; }
+
+/* ---------- Full News Summary ---------- */
+.qmod-fullnews .qmod-quotehead { display: none; }
+.qmod-fullnews .qmod-block-wrapper, .qmod-fullnews .qmod-news-list { background: transparent; }
+.qmod-fullnews.qmod-ui-tool h2.qmod-heading { margin: 0 0 18px; padding: 0; background: none; font-family: var(--qmods-headline-font-family); font-size: var(--qmods-headline-h2-font-size); font-weight: var(--qmods-headline-font-weight); line-height: 1.15; letter-spacing: var(--qmods-headline-letter-spacing); color: var(--qmods-headline-color); }
+.qmod-fullnews.qmod-ui-tool h3.qmod-heading { margin: 26px 0 4px; padding: 0; background: var(--qmods-headline-h3-background); font-family: var(--qmods-headline-font-family); font-size: var(--qmods-headline-h3-font-size); font-weight: 600; line-height: 1.2; letter-spacing: .04em; text-transform: uppercase; color: var(--rx-muted); }
+.qmod-fullnews.qmod-ui-tool .qmod-news-list .qmod-newsitem { margin: 0; padding: 15px 0; border-top: 1px solid var(--rx-line); border-bottom: 0; }
+.qmod-fullnews.qmod-ui-tool .qmod-newsitem .qmod-news-element { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 8px; }
+.qmod-fullnews.qmod-ui-tool .qmod-newsitem .qmod-news-element .qmod-news-date, .qmod-fullnews.qmod-ui-tool .qmod-newsitem .qmod-news-element .qmod-news-source { float: none; order: 1; width: auto; margin: 0; padding: 0; font-size: 13px; font-weight: 600; line-height: 1.3; letter-spacing: .04em; text-transform: uppercase; color: var(--rx-muted); }
+.qmod-fullnews.qmod-ui-tool .qmod-newsitem .qmod-news-element .qmod-news-source { order: 2; font-weight: 400; }
+.qmod-fullnews.qmod-ui-tool .qmod-newsitem .qmod-news-element .qmod-news-source::before { content: "\00B7"; margin-right: 8px; }
+.qmod-fullnews.qmod-ui-tool .qmod-newsitem .qmod-news-element .qmod-headline { order: 3; flex: 0 0 100%; display: block; margin: 6px 0 4px; font-size: 16px; font-weight: 600; line-height: 1.35; color: var(--rx-ink); text-decoration: none; }
+.qmod-fullnews.qmod-ui-tool .qmod-newsitem .qmod-news-element .qmod-headline:hover, .qmod-fullnews.qmod-ui-tool .qmod-newsitem .qmod-news-element .qmod-headline:focus { color: var(--rx-red); }
+.qmod-fullnews.qmod-ui-tool .qmod-newsitem .qmod-news-element .qmod-news-summary { order: 4; flex: 0 0 100%; font-size: 14.5px; line-height: 1.5; color: var(--rx-muted); }
+.qmod-fullnews.qmod-ui-tool .qmod-newsitem .qmod-news-element .qmod-news-ai-group { order: 5; }
+.qmod-fullnews input.qmod-datepicker { height: 40px; border: 1px solid #C9D1DC; border-radius: 8px; font-family: var(--QMOD-font-family); font-size: 15px; color: var(--rx-ink); }
+.qmod-fullnews .qmod-modifiers .qmod-btn { height: 40px; padding: 0 20px; border: 1px solid transparent; border-radius: var(--qmods-btn-border-radius); font-family: var(--qmods-btn-font-family); font-size: 14.5px; font-weight: var(--qmods-btn-font-weight); line-height: 1; }
+.qmod-fullnews .qmod-modifiers .qmod-btn.qmod-darkblue { border-color: var(--qmods-primary); background: var(--qmods-primary); color: var(--qmods-btn-font-color); }
+.qmod-fullnews .qmod-modifiers .qmod-btn.qmod-darkblue:hover, .qmod-fullnews .qmod-modifiers .qmod-btn.qmod-darkblue:focus { border-color: var(--qmods-primary-hover); background: var(--qmods-primary-hover); }
+.qmod-fullnews .qmod-modifiers .qmod-btn.qmod-green { border-color: var(--rx-line); background: #FFFFFF; color: var(--rx-ink); }
+.qmod-fullnews .qmod-modifiers .qmod-btn.qmod-green:hover, .qmod-fullnews .qmod-modifiers .qmod-btn.qmod-green:focus { border-color: var(--rx-red); color: var(--rx-red); }
+.qmod-fullnews.qmod-ui-tool .qmod-paginator .qmod-btn { min-width: 34px; height: 34px; margin: 0 2px; padding: 0 14px; border: 1px solid var(--rx-line); border-radius: var(--qmods-paginate-btn-border-radius); background: var(--qmods-paginate-btn-background); color: var(--qmods-paginate-btn-color); font-size: 13.5px; }
+.qmod-fullnews.qmod-ui-tool .qmod-paginator .qmod-btn:hover, .qmod-fullnews.qmod-ui-tool .qmod-paginator .qmod-btn:focus { border-color: var(--rx-red); color: var(--rx-red); }
+.qmod-fullnews.qmod-ui-tool .qmod-paginator .qmod-btn.qmod-btn-active, .qmod-fullnews.qmod-ui-tool .qmod-paginator .qmod-btn.qmod-btn-active:hover { border-color: var(--qmods-paginate-btn-active-background); background: var(--qmods-paginate-btn-active-background); color: #FFFFFF; }
+.qmod-fullnews.qmod-ui-tool .qmod-paginator .qmod-btn.qmod-disabled { opacity: .45; }
+.qmod-fullnews .qmod-ui-modal { border-radius: 16px; overflow: hidden; box-shadow: 0 24px 60px rgba(11, 29, 58, .25); }
+.qmod-fullnews .qmod-ui-modal .qmod-ui-modal-titlebar { padding: 12px 14px 12px 30px; border-bottom: 1px solid var(--rx-line); background: #FFFFFF; }
+.qmod-fullnews .qmod-ui-modal .qmod-ui-modal-titlebar .qmod-ui-modal-title { font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: var(--rx-muted); }
+.qmod-fullnews .qmod-ui-modal .qmod-titlebar-buttons .qmod-btn { border-color: transparent; background: transparent; color: var(--rx-muted); }
+.qmod-fullnews .qmod-ui-modal .qmod-titlebar-buttons .qmod-btn:hover, .qmod-fullnews .qmod-ui-modal .qmod-titlebar-buttons .qmod-btn:focus { color: var(--rx-red); }
+.qmod-fullnews .qmod-ui-modal .qmod-btn.qmod-modal-close { width: 40px; height: 40px; padding: 0; border-radius: 999px; background: var(--rx-mist); color: var(--rx-ink); }
+.qmod-fullnews .qmod-ui-modal .qmod-btn.qmod-modal-close:hover, .qmod-fullnews .qmod-ui-modal .qmod-btn.qmod-modal-close:focus { background: var(--rx-red); color: #FFFFFF; }
+.qmod-fullnews .qmod-ui-modal .qmod-ui-modal-body { padding: 0 30px; }
+.qmod-fullnews .qmod-ui-modal .qmod-headlines-story h3 { font-family: var(--qmods-headline-font-family); font-size: 24px; font-weight: 700; line-height: 1.2; letter-spacing: -.02em; color: var(--rx-ink); }
+.qmod-fullnews .qmod-ui-modal .qmod-story { font-size: 15.5px; line-height: 1.6; }
+.qmod-fullnews .qmod-ui-modal .qmod-story a { color: var(--rx-red); }
+.qmod-fullnews .qmod-ui-modal .qmod-story-source { font-size: 13px; color: var(--rx-muted); }
+
+/* ---------- Site overrides ---------- */
+/* Each module sits in a card that already has its own title */
+.qmod-sec-filings.qmod-ui-tool h2.qmod-heading,
+.qmod-fullnews.qmod-ui-tool h2.qmod-heading { display: none; }
+/* Wide quote bar on the Stock Information page: four stats across */
+@media (min-width: 961px) {
+  .ir-quote-wide .qmod-detailedquote .qmod-quotegrid-table { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+.qm-attrib { margin: 14px 0 0; font-size: 12px; line-height: 1.5; color: var(--rx-muted); }
+.qm-attrib a { color: inherit; text-decoration: underline; }

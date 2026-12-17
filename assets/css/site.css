@@ -1224,3 +1224,17 @@ td.soon{color:var(--muted);font-size:13.5px}
 
 .ir-contact-line{margin:0;text-align:center;font-size:15.5px;color:var(--muted)}
 .ir-contact-line a{color:var(--navy);font-weight:600}
+
+/* stock page: horizontal quote bar, big chart, compact share info */
+.ir-quote-h{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:14px 40px;padding:26px 32px}
+.ir-quote-h .ir-quote-top{flex-direction:column;align-items:flex-start;gap:8px}
+.ir-quote-h .ir-quote-now{margin:0}
+.ir-quote-h .ir-quote-grid{grid-template-columns:repeat(4,minmax(0,1fr));border-top:0;padding:0 0 0 32px;border-left:1px solid rgba(255,255,255,.18)}
+.ir-quote-h .ir-quote-note{grid-column:1/-1;margin:0;padding-top:14px;border-top:1px solid rgba(255,255,255,.12)}
+.ir-chart-lg{height:440px}
+.si-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.si-list{margin:0}
+.si-list>div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.si-list dt{color:var(--muted);margin:0}
+.si-list dd{margin:0;color:var(--ink);font-weight:500}
+@media (max-width:960px){.ir-quote-h{grid-template-columns:1fr}.ir-quote-h .ir-quote-grid{grid-template-columns:1fr 1fr;padding:16px 0 0;border-left:0;border-top:1px solid rgba(255,255,255,.18)}.si-cols{grid-template-columns:1fr}.ir-chart-lg{height:300px}}

@@ -1169,3 +1169,7 @@ td.soon{color:var(--muted);font-size:13.5px}
 /* 7 IR tiles: last one fills the row */
 .ir-tiles>.ir-tile:last-child:nth-child(4n+3){grid-column:span 2}
 @media (max-width:760px){.ir-tiles>.ir-tile:last-child:nth-child(4n+3){grid-column:auto}.ir-tiles>.ir-tile:last-child:nth-child(odd){grid-column:span 2}}
+
+/* Investor Relations hero: show the whole house photo */
+.phero-media.ir-house{background-size:contain;background-position:right center;background-repeat:no-repeat}
+@media (max-width:760px){.phero-media.ir-house{background-size:cover;background-position:center}}

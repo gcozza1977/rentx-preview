@@ -16,3 +16,20 @@
     });
   });
 })();
+
+/* Until RNTX trades, QuoteMedia answers "Invalid Symbol". Show the site's own
+   message in place of that error; the module takes over by itself once data exists. */
+(function () {
+  document.querySelectorAll(".qtool[data-rx-fallback]").forEach(function (tool) {
+    var note = document.createElement("p");
+    note.className = tool.getAttribute("data-rx-fallback-class") || "ir-empty";
+    note.innerHTML = tool.getAttribute("data-rx-fallback");
+    note.hidden = true;
+    tool.parentNode.insertBefore(note, tool.nextSibling);
+    function check() {
+      var bad = /invalid symbol|no data|not available/i.test(tool.textContent || "");
+      tool.hidden = bad; note.hidden = !bad;
+    }
+    new MutationObserver(check).observe(tool, { childList: true, subtree: true, characterData: true });
+  });
+})();

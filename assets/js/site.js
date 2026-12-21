@@ -50,7 +50,25 @@
         return;
       }
       if (!cfg.formEndpoint) {
-        showStatus(form, "Staging only: this form is not connected yet, so nothing was sent.", true);
+        // No form service yet: open the visitor's email program with the message
+        // addressed to Investor Relations, ready to send (Dec 21, 2026).
+        var kind = form.getAttribute("data-form");
+        var lines = [];
+        Array.prototype.forEach.call(form.elements, function (el) {
+          if (!el.name || el.type === "submit" || el.type === "hidden" || el.closest("[aria-hidden='true']")) return;
+          if ((el.type === "checkbox" || el.type === "radio") && !el.checked) return;
+          var v = (el.type === "checkbox") ? "Yes" : String(el.value || "").trim();
+          if (!v) return;
+          var lab = el.closest("label"), span = lab && (lab.querySelector(".sr-only") || lab.querySelector("span"));
+          var t = el.type === "radio" ? "Topic" : el.type === "checkbox" ? "Consent to email alerts" : (span ? span.textContent : el.name);
+          t = String(t).replace(/Optional/g, "").replace(/\(optional\)/gi, "").replace(/\s+/g, " ").trim().slice(0, 120);
+          lines.push((el.type === "textarea" || el.tagName === "TEXTAREA") ? "\n" + v : t + ": " + v);
+        });
+        var subject = kind === "alerts" ? "Email alert sign-up" : "Website inquiry";
+        var href = "mailto:" + (cfg.irEmail || "IR@rentxresidential.com") +
+          "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n").slice(0, 1800));
+        window.location.href = href;
+        showStatus(form, "Your email program should open with your message ready to send. If it doesn't, please write to IR@rentxresidential.com.", false);
         return;
       }
       var payload = Object.fromEntries(new FormData(form).entries());

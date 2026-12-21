@@ -1270,8 +1270,8 @@ td.soon{color:var(--muted);font-size:13.5px}
 .stay-form label.stay-consent span{font-weight:400}
 
 /* Dec 21, 2026: larger page-heading labels (Company, Contact, News, Investor Relations, Legal...) */
-.ns-copy .kicker,.phero-copy .kicker{font-size:15.5px;letter-spacing:.09em;margin-bottom:16px}
-.ns-copy .kicker::before,.phero-copy .kicker::before{width:28px}
+.ns-copy .kicker:not(.both),.phero-copy .kicker:not(.both){font-size:15.5px;letter-spacing:.09em;margin-bottom:16px}
+.ns-copy .kicker:not(.both)::before,.phero-copy .kicker:not(.both)::before{width:28px}
 /* Dec 21, 2026: "Coming soon" beside the TSXV: RNTX button until trading starts */
 .hero-actions:has(.hero-soon){flex-direction:row;align-items:center;flex-wrap:wrap}
 .hero-actions .hero-soon{display:inline-flex;align-items:center;height:48px;padding:0 20px;border:1.5px solid rgba(255,255,255,.55);border-radius:999px;font:600 14px/1 var(--body);letter-spacing:.06em;text-transform:uppercase;color:#fff;white-space:nowrap}
